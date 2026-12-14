@@ -1,2 +1,5 @@
-const a = 1
-const b = "Наша ветка lesson-1"
+let title, screens, screenPrice, rollback, fullPrice, adaptive;
+
+alert("Hello world!");
+console.log("Я начал учить Js");
+
